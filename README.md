@@ -63,10 +63,5 @@ We are using **CTEs (Common Table Expressions), Window Functions, and Subqueries
 - GitHub (for version control and submission)  
 - Browser / Snipping tool (optional, for query outputs)  
 
----
 
-## Deliverables
 
-1. `task2_sql_analysis.sql` → Contains all queries, table creation, and comments  
-2. Optional: Query output screenshots (for validation)  
-3. This `README.md` → Explains objective, tables, techniques, and analysis
